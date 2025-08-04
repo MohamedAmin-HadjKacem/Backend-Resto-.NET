@@ -1,0 +1,13 @@
+INSERT INTO Categorie (Nom, Description, ImageSrc) VALUES 
+('Entrees', 'Plats légers servis avant le plat principal.', '/images/Entrees.jpg'),
+('Plats principaux', 'Le cœur du repas, généralement plus consistant.', '/images/Plats_principaux.jpg'),
+('Desserts', 'Gourmandises sucrées pour conclure le repas.', '/images/Desserts.jpg'),
+('Boissons', 'Boissons avec ou sans alcool.', '/images/Boissons.jpg'),
+('Petits dejeuners', 'Options pour le matin.', '/images/Petits_dejeuners.jpg'),
+('Snacks', 'Plats rapides à grignoter.', '/images/Snacks.jpg'),
+('Menu enfants', 'Plats adaptés pour les plus jeunes.', '/images/Menu_enfants.jpg'),
+('Specialites locales', 'Plats représentatifs de la région.', '/images/Specialites_locales.jpg'),
+('Menus vegetariens', 'Plats sans viande pour les végétariens.', '/images/Menus_vegetariens.jpg'),
+('Menus vegan', 'Plats sans produits dorigine animale.', '/images/Menus_vegan.jpg'),
+('Menus sante', 'Options faibles en calories ou nutritives.', '/images/Menus_sante.jpg'),
+('Grillades', 'Plats préparés au grill.', '/images/Grillades.jpg');

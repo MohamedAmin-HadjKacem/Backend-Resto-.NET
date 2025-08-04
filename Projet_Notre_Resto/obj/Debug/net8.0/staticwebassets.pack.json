@@ -1,0 +1,365 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Boissons.jpg",
+      "PackagePath": "staticwebassets\\images\\Boissons.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Desserts.jpg",
+      "PackagePath": "staticwebassets\\images\\Desserts.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Entrees.jpg",
+      "PackagePath": "staticwebassets\\images\\Entrees.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Grillades.jpg",
+      "PackagePath": "staticwebassets\\images\\Grillades.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Menu_enfants.jpg",
+      "PackagePath": "staticwebassets\\images\\Menu_enfants.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Menus_santé.jpg",
+      "PackagePath": "staticwebassets\\images\\Menus_santé.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Menus_vegan.jpg",
+      "PackagePath": "staticwebassets\\images\\Menus_vegan.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Menus_végétariens.jpg",
+      "PackagePath": "staticwebassets\\images\\Menus_végétariens.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Petits_déjeuners.jpg",
+      "PackagePath": "staticwebassets\\images\\Petits_déjeuners.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Plats_principaux.jpg",
+      "PackagePath": "staticwebassets\\images\\Plats_principaux.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Snacks.jpg",
+      "PackagePath": "staticwebassets\\images\\Snacks.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\Spécialités_locales.jpg",
+      "PackagePath": "staticwebassets\\images\\Spécialités_locales.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\bagel.jpg",
+      "PackagePath": "staticwebassets\\images\\bagel.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\batonnets_fromage.jpg",
+      "PackagePath": "staticwebassets\\images\\batonnets_fromage.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\bowl_riz_vegan.jpg",
+      "PackagePath": "staticwebassets\\images\\bowl_riz_vegan.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\briouates.jpg",
+      "PackagePath": "staticwebassets\\images\\briouates.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\brochettes_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\brochettes_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\bruschetta.jpg",
+      "PackagePath": "staticwebassets\\images\\bruschetta.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\burger_classique.jpg",
+      "PackagePath": "staticwebassets\\images\\burger_classique.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\burger_vegetarien.jpg",
+      "PackagePath": "staticwebassets\\images\\burger_vegetarien.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\burger_vegetaux.jpg",
+      "PackagePath": "staticwebassets\\images\\burger_vegetaux.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\cafe_expresso.jpg",
+      "PackagePath": "staticwebassets\\images\\cafe_expresso.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\caviar_aubergine.jpg",
+      "PackagePath": "staticwebassets\\images\\caviar_aubergine.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\chakchouka.jpg",
+      "PackagePath": "staticwebassets\\images\\chakchouka.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\chips_pommes_terre.jpg",
+      "PackagePath": "staticwebassets\\images\\chips_pommes_terre.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\cocktail.jpg",
+      "PackagePath": "staticwebassets\\images\\cocktail.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\cote_porc.jpg",
+      "PackagePath": "staticwebassets\\images\\cote_porc.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\couscous_royal.jpg",
+      "PackagePath": "staticwebassets\\images\\couscous_royal.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\couscous_traditionnel.jpg",
+      "PackagePath": "staticwebassets\\images\\couscous_traditionnel.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\creme_brulee.jpg",
+      "PackagePath": "staticwebassets\\images\\creme_brulee.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\croissant.jpg",
+      "PackagePath": "staticwebassets\\images\\croissant.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\croquettes_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\croquettes_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\eau_minérale.jpg",
+      "PackagePath": "staticwebassets\\images\\eau_minérale.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\fondant_chocolat.jpg",
+      "PackagePath": "staticwebassets\\images\\fondant_chocolat.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\gateau_banane.jpg",
+      "PackagePath": "staticwebassets\\images\\gateau_banane.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\gateau_chocolat_enfants.jpg",
+      "PackagePath": "staticwebassets\\images\\gateau_chocolat_enfants.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\gateau_citron.jpg",
+      "PackagePath": "staticwebassets\\images\\gateau_citron.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\grillade_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\grillade_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\grillades_legumes.jpg",
+      "PackagePath": "staticwebassets\\images\\grillades_legumes.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\hamburger_classique.jpg",
+      "PackagePath": "staticwebassets\\images\\hamburger_classique.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\harira.jpg",
+      "PackagePath": "staticwebassets\\images\\harira.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\jus_orange.jpg",
+      "PackagePath": "staticwebassets\\images\\jus_orange.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\jus_pomme.jpg",
+      "PackagePath": "staticwebassets\\images\\jus_pomme.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\jus_pomme_enfants.jpg",
+      "PackagePath": "staticwebassets\\images\\jus_pomme_enfants.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\limonade_maison.jpg",
+      "PackagePath": "staticwebassets\\images\\limonade_maison.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\mini_burger.jpg",
+      "PackagePath": "staticwebassets\\images\\mini_burger.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\mousse_chocolat.jpg",
+      "PackagePath": "staticwebassets\\images\\mousse_chocolat.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\nachos.jpg",
+      "PackagePath": "staticwebassets\\images\\nachos.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\oeuf_cocotte.jpg",
+      "PackagePath": "staticwebassets\\images\\oeuf_cocotte.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\omelette.jpg",
+      "PackagePath": "staticwebassets\\images\\omelette.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\pain_au_chocolat.jpg",
+      "PackagePath": "staticwebassets\\images\\pain_au_chocolat.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\panna_cotta.jpg",
+      "PackagePath": "staticwebassets\\images\\panna_cotta.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\pastilla_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\pastilla_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\pizza_margherita.jpg",
+      "PackagePath": "staticwebassets\\images\\pizza_margherita.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\pizza_slice.jpg",
+      "PackagePath": "staticwebassets\\images\\pizza_slice.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\poisson_au_grill.jpg",
+      "PackagePath": "staticwebassets\\images\\poisson_au_grill.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\poisson_grille.jpg",
+      "PackagePath": "staticwebassets\\images\\poisson_grille.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\pommes_terres_frites.jpg",
+      "PackagePath": "staticwebassets\\images\\pommes_terres_frites.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\porridge.jpg",
+      "PackagePath": "staticwebassets\\images\\porridge.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\quesadilla.jpg",
+      "PackagePath": "staticwebassets\\images\\quesadilla.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\quiche_epinards.jpg",
+      "PackagePath": "staticwebassets\\images\\quiche_epinards.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\quinoa_legumes.jpg",
+      "PackagePath": "staticwebassets\\images\\quinoa_legumes.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\ragout_legumes.jpg",
+      "PackagePath": "staticwebassets\\images\\ragout_legumes.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\resto.jpg",
+      "PackagePath": "staticwebassets\\images\\resto.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\salade_mediterraneenne.jpg",
+      "PackagePath": "staticwebassets\\images\\salade_mediterraneenne.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\salade_poulet_grille.jpg",
+      "PackagePath": "staticwebassets\\images\\salade_poulet_grille.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\salade_quinoa.jpg",
+      "PackagePath": "staticwebassets\\images\\salade_quinoa.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\salade_verte.jpg",
+      "PackagePath": "staticwebassets\\images\\salade_verte.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\sandwich_fromage.jpg",
+      "PackagePath": "staticwebassets\\images\\sandwich_fromage.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\sandwich_jambon.jpg",
+      "PackagePath": "staticwebassets\\images\\sandwich_jambon.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\smoothie_vert.jpg",
+      "PackagePath": "staticwebassets\\images\\smoothie_vert.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\soupe_detox.jpg",
+      "PackagePath": "staticwebassets\\images\\soupe_detox.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\soupe_lentilles.jpg",
+      "PackagePath": "staticwebassets\\images\\soupe_lentilles.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\soupe_patates_douces.jpg",
+      "PackagePath": "staticwebassets\\images\\soupe_patates_douces.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\soupe_tomates.jpg",
+      "PackagePath": "staticwebassets\\images\\soupe_tomates.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\spaghetti_bolognaise.jpg",
+      "PackagePath": "staticwebassets\\images\\spaghetti_bolognaise.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\steak_frites.jpg",
+      "PackagePath": "staticwebassets\\images\\steak_frites.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\steak_grille.jpg",
+      "PackagePath": "staticwebassets\\images\\steak_grille.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\tacos_vegetariens.jpg",
+      "PackagePath": "staticwebassets\\images\\tacos_vegetariens.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\tajine_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\tajine_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\tartare_saumon.jpg",
+      "PackagePath": "staticwebassets\\images\\tartare_saumon.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\the_vert.jpg",
+      "PackagePath": "staticwebassets\\images\\the_vert.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\tiramisu.jpg",
+      "PackagePath": "staticwebassets\\images\\tiramisu.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\wrap_poulet.jpg",
+      "PackagePath": "staticwebassets\\images\\wrap_poulet.jpg"
+    },
+    {
+      "Id": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\wwwroot\\images\\wrap_vegan.jpg",
+      "PackagePath": "staticwebassets\\images\\wrap_vegan.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Projet_Notre_Resto.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Projet_Notre_Resto.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Projet_Notre_Resto.props",
+      "PackagePath": "build\\Projet_Notre_Resto.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Projet_Notre_Resto.props",
+      "PackagePath": "buildMultiTargeting\\Projet_Notre_Resto.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Projet_Notre_Resto.props",
+      "PackagePath": "buildTransitive\\Projet_Notre_Resto.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

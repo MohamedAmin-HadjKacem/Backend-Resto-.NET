@@ -1,0 +1,377 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.AspNetUsers.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\projetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\projetcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\reepository\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\reepository\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\controllers\\commandearticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\controllers\\commandearticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\commandearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\commandearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.Commande.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.CommandeArticle.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\controllers\\commandecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\controllers\\commandecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\reepository\\commandearticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\reepository\\commandearticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\commande.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\reepository\\commandearticleirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\reepository\\commandearticleirepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\reepository\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\reepository\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\controllers\\categoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\controllers\\categoriecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\reepository\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\reepository\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|e:\\2glid-s1\\dotnet\\projet_mon_resto\\projet_notre_resto\\projet_notre_resto\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B69558F-46BE-40EA-AC32-5086387B16C9}|Projet_Notre_Resto\\Projet_Notre_Resto.csproj|solutionrelative:projet_notre_resto\\models\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.AspNetUsers.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.AspNetUsers.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.AspNetUsers.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-20T09:09:46.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T18:49:11.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Controllers\\ArticleController.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Controllers\\ArticleController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwC4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:52:04.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Article.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Article.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Article.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Article.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Article.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBgAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:12:07.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjetContext.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\ProjetContext.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\ProjetContext.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\ProjetContext.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\ProjetContext.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswCYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:52:04.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Program.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Program.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Program.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T17:42:48.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Reepository\\IClientRepository.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\IClientRepository.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Reepository\\IClientRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T21:35:03.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterDTO.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\DTO\\RegisterDTO.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\DTO\\RegisterDTO.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\DTO\\RegisterDTO.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\DTO\\RegisterDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T18:44:18.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\DTO\\LoginDTO.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T18:44:19.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Client.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Client.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Client.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T18:39:44.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CommandeArticleController.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CommandeArticleController.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Controllers\\CommandeArticleController.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CommandeArticleController.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Controllers\\CommandeArticleController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:51:16.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "dbo.CommandeArticle.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.CommandeArticle.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.CommandeArticle.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-19T14:11:52.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dbo.Commande.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.Commande.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/MonRestoFinal/True/SqlTable/dbo.Commande.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-19T14:07:12.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Commande.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Commande.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Commande.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Commande.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Commande.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:35:50.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CommandeArticle.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\CommandeArticle.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\CommandeArticle.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\CommandeArticle.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\CommandeArticle.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:41:31.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CommandeArticleIRepository.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleIRepository.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleIRepository.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleIRepository.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleIRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:48:07.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CommandeController.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CommandeController.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Controllers\\CommandeController.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CommandeController.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Controllers\\CommandeController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T13:58:35.33Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommandeArticleRepository.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleRepository.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleRepository.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleRepository.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Reepository\\CommandeArticleRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:49:01.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IdentityDbContext.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\IdentityDbContext.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\IdentityDbContext.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\IdentityDbContext.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\IdentityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T22:52:55.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Reepository\\ArticleRepository.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\ArticleRepository.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Reepository\\ArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:56:03.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CategorieController.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CategorieController.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Controllers\\CategorieController.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Controllers\\CategorieController.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Controllers\\CategorieController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T12:11:38.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Categorie.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Categorie.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Categorie.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Categorie.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:57:23.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "Projet_Notre_Resto\\Models\\Reepository\\IArticleRepository.cs",
+              "ToolTip": "E:\\2GLID-S1\\DOTNET\\Projet_Mon_Resto\\Projet_Notre_Resto\\Projet_Notre_Resto\\Models\\Reepository\\IArticleRepository.cs",
+              "RelativeToolTip": "Projet_Notre_Resto\\Models\\Reepository\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T11:56:50.153Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
